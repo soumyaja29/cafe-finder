@@ -1,0 +1,131 @@
+/* Base body */
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  background-color: #E7F2EF;
+  color: #19183B;
+}
+
+/* App container */
+.app {
+  padding: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  background-color: #19183B;
+  color: #E7F2EF;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+}
+
+/* Search bar */
+.searchbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.searchbar input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #708993;
+  border-radius: 8px;
+  outline: none;
+}
+
+.searchbar select,
+.searchbar button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #708993;
+  color: #E7F2EF;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.searchbar button:hover,
+.searchbar select:hover {
+  background-color: #A1C2BD;
+}
+
+/* Main layout */
+main {
+  display: flex;
+  gap: 16px;
+}
+
+/* Results panel */
+.results {
+  width: 380px;
+  max-height: 600px;
+  overflow-y: auto;
+  border-left: 2px solid #708993;
+  padding: 16px;
+  background-color: #A1C2BD;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.results h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.results ul {
+  list-style: none;
+  padding: 0;
+}
+
+.results li {
+  margin-bottom: 14px;
+  padding: 10px;
+  background-color: #E7F2EF;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.results li:hover {
+  background-color: #DCE8E2;
+}
+
+/* Map */
+#map {
+  border: 2px solid #708993;
+  border-radius: 12px;
+  flex: 1;
+  height: 600px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  padding: 14px;
+  text-align: center;
+  background-color: #19183B;
+  color: #E7F2EF;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1000px) {
+  main {
+    flex-direction: column;
+  }
+  .results {
+    width: 100%;
+    border-left: none;
+    margin-top: 16px;
+  }
+}
+
